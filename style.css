@@ -1,0 +1,89 @@
+body{
+background-color: rgb(13,26,45);
+padding: 16px;
+font: 1em sans-serif;
+}
+
+.Card {
+  padding: 1rem;
+    position: absolute;
+    margin: auto;
+    inset: 0;
+    border-radius: 16px;
+    border-radius: 5px;
+    border-radius: 1rem;
+
+    max-height: 520px;
+    max-width: 300px;
+  
+    background-color:#15273f;
+    
+
+  box-shadow:-3px 7px 20px 0px rgba(0, 0, 0, 0.3);
+}
+.eye{
+  position: absolute;
+    margin: 43%;
+    inset: 0;
+}
+
+h2{
+  color: white;
+}
+img{
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+p{
+  font: 12px sans-serif;
+
+color:#7c94b4;
+}
+
+.medium{
+   position: relative;
+  left: 0px;;
+  width: 12px; }
+
+.eth  {
+  padding:
+  position: relative;
+  left: 30px;;
+  color:#02fefc; 
+}
+
+.clock{
+  position: relative;
+  left: 64%;
+  bottom: 15px;
+max-width:16px; 
+}
+.left{
+  color:#7c94b4;
+position: relative;
+  left: 70%;
+  bottom: 35px;
+}
+hr{
+position: relative;
+bottom: 20px;
+}
+.avatar{
+  position: relative;
+  max-width: 30px;
+  bottom: 20px;}
+
+  .Creation{
+    color: #7c94b4;
+    font-family: sans-serif;
+    position: relative;
+    left: 40px;
+    bottom: 40px;}
+    .Wyvern{
+      color: #02fefc;
+     font: 1em sans-serif;
+position: relative;
+bottom: 57px;
+left: 42%;
+    }
